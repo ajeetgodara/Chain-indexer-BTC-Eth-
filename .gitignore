@@ -1,0 +1,41 @@
+# Binaries and executables
+indexer_bin
+api_bin
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+test_bin
+
+# Logs
+*.log
+api.log
+indexer.log
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Frontend build artifacts
+frontend/dist/
+frontend/build/
+.vite/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker related (optional, but good to keep clean)
+.docker/
